@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231f">
+  <meta name="description" content="MORI Asian Kitchen — меню азиатской кухни. Роллы, рамен, вок и закуски.">
+  <title>MORI Asian Kitchen — меню</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="MORI — на главную"><span class="brand-mark">森</span><span>MORI<small>ASIAN KITCHEN</small></span></a>
+    <nav class="main-nav" aria-label="Главная навигация">
+      <a href="#menu">Меню</a><a href="#about">О нас</a><a href="#contacts">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#menu">Выбрать блюдо <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> АЗИЯ БЛИЖЕ, ЧЕМ КАЖЕТСЯ</p>
+        <h1>Вкус Азии<br><em>в каждом моменте.</em></h1>
+        <p class="hero-description">Яркие сочетания, любимая классика и немного гастрономических открытий. Выбирайте то, что хочется сегодня.</p>
+        <a class="primary-button" href="#menu">Открыть меню <span>↓</span></a>
+        <div class="hero-note"><span class="note-line"></span><span>Свежие ингредиенты · Большой вкус</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=85" alt="" class="hero-image" onerror="this.src='https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=85'">
+        <div class="hero-stamp"><span>心</span><small>MADE WITH<br>GOOD TASTE</small></div>
+        <div class="hero-caption">MORI / № 01<br><b>ASIAN FOOD CULTURE</b></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Особенности"><span>ROLLS</span><i>✳</i><span>RAMEN</span><i>✳</i><span>WOK</span><i>✳</i><span>GOOD MOOD</span><i>✳</i><span>ROLLS</span></section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> ЧТО БУДЕМ ПРОБОВАТЬ?</p><h2>Наше <em>меню</em></h2></div>
+        <p class="section-intro">От нежных роллов до насыщенного рамена — найдите своего фаворита.</p>
+      </div>
+      <div class="menu-tools">
+        <div class="category-list" role="group" aria-label="Категории меню">
+          <button class="category active" data-category="all">Всё меню</button>
+          <button class="category" data-category="rolls">Роллы</button>
+          <button class="category" data-category="ramen">Рамен</button>
+          <button class="category" data-category="wok">Вок</button>
+          <button class="category" data-category="snacks">Закуски</button>
+          <button class="category" data-category="drinks">Напитки</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="menu-search" type="search" placeholder="Найти блюдо..." aria-label="Поиск по меню"></label>
+      </div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>Ничего не найдено. Попробуйте изменить запрос.</p>
+      <p class="menu-disclaimer">Изображения представлены для ознакомления. Состав и наличие блюд уточняйте у ресторана.</p>
+    </section>
+
+    <section class="feature-band" id="about">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=1200&q=85" alt="Азиатское блюдо на столе" loading="lazy"></div>
+      <div class="feature-copy"><p class="eyebrow light"><span></span> НАША ФИЛОСОФИЯ</p><h2>Маленькое путешествие.<br><em>Большое удовольствие.</em></h2><p>MORI — концепция азиатской кухни, вдохновлённая разнообразием вкусов Востока. Мы собрали в меню блюда, к которым хочется возвращаться.</p><a href="#menu" class="text-link">Найти любимое блюдо <span>↗</span></a></div>
+    </section>
+
+    <section class="visit-section section-wrap" id="contacts">
+      <div><p class="eyebrow"><span></span> БУДЕМ РАДЫ ВАС ВИДЕТЬ</p><h2>Загляните<br><em>на вкус Азии.</em></h2></div>
+      <div class="visit-details">
+        <div><small>АДРЕС</small><p>Астана, Казахстан<br><span class="muted">Точный адрес будет добавлен</span></p></div>
+        <div><small>ЧАСЫ РАБОТЫ</small><p>Ежедневно<br><span class="muted">Время работы уточняется</span></p></div>
+        <div><small>СВЯЗЬ</small><p><span class="muted">Телефон и соцсети будут добавлены</span></p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">森</span><span>MORI<small>ASIAN KITCHEN</small></span></a><p>Вкус Азии — в сердце Астаны.</p><span class="copyright">© <span id="year"></span> MORI Asian Kitchen</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
